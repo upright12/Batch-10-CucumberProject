@@ -1,0 +1,260 @@
+<dependency>
+      <groupId>org.seleniumhq.selenium</groupId>
+      <artifactId>selenium-java</artifactId>
+      <version>4.34.0</version>
+    </dependency>
+
+    To interact with the browser and the webpage including webElement
+
+ ---------------------------------------------
+
+ <dependency>
+       <groupId>io.github.bonigarcia</groupId>
+       <artifactId>webdrivermanager</artifactId>
+       <version>5.7.0</version>
+     </dependency>
+
+     To get the current version of the browser
+
+ ---------------------------------------
+
+ <dependency>
+       <groupId>org.testng</groupId>
+       <artifactId>testng</artifactId>
+       <version>7.11.0</version>
+       <scope>test</scope>
+     </dependency>
+
+     Organize the test and Validate the features
+
+   For organizing --use different annotation like
+    @Test, @BeforeClass, @AfterClass
+   @BeforeMethod.... and priority,
+   depends on Methods,
+   Parallel Testing, GroupTesting
+   For validation-- Assert.assertEquals
+  ---------------------------------------
+
+
+    <dependency>
+        <groupId>io.cucumber</groupId>
+        <artifactId>cucumber-java</artifactId>
+        <version>7.21.0</version>
+      </dependency>
+
+      for Behaviour driven development. We express our behavior using
+      Gherkin that is readable for everyone. and the development of that behaviour we use
+      Cucumber-Java.
+      We connect our code with the features/test case using cucumber-Java
+
+      ---------------------------------------
+
+      <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-testng</artifactId>
+            <version>7.21.0</version>
+          </dependency>
+
+          It helps us to execute the test.
+
+          ----------------------------------
+           <dependency>
+        <groupId>com.aventstack</groupId>
+         <artifactId>extentreports</artifactId>
+         <version>5.0.9</version>
+         </dependency>
+
+          <dependency>
+           <groupId>tech.grasshopper</groupId>
+            <artifactId>extentreports-cucumber7-adapter</artifactId>
+            <version>1.10.1</version>
+            </dependency
+
+
+              For cucumber reporting
+              ---------------------------------
+
+              <dependency>
+                    <groupId>io.rest-assured</groupId>
+                    <artifactId>rest-assured</artifactId>
+                    <version>5.5.5</version>
+                    <scope>test</scope>
+                  </dependency>
+               ---------------------------------
+               <dependency>
+               <groupId>org.apache.poi</groupId>
+               <artifactId>poi</artifactId>
+               <version>4.1.2</version>
+               </dependency>
+
+               <!-- https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml -->
+               <dependency>
+               <groupId>org.apache.poi</groupId>
+               <artifactId>poi-ooxml</artifactId>
+               <version>4.1.2</version>
+               </dependency>
+
+               <!-- https://mvnrepository.com/artifact/org.apache.poi/poi-scratchpad -->
+               <dependency>
+               <groupId>org.apache.poi</groupId>
+               <artifactId>poi-scratchpad</artifactId>
+               <version>4.1.2</version>
+               </dependency>
+
+               For Excel Connection
+               ------------------------------------
+
+                 <dependency>
+                         <groupId>com.mysql</groupId>
+                         <artifactId>mysql-connector-j</artifactId>
+                         <version>9.4.0</version>
+                     </dependency>
+
+                    For Database Connection
+                     -----------------------------------
+          How many types of waits in Selenium
+1. Implicit Wait- global wait
+This will wait a particular time before throwing an exception.
+This is a global wait
+2. Explicit Wait - on a particular Element
+    a. WebDriverWait - We only use this one.
+    This will wait a particular time before throwing an exception.
+    This applies on a specific element
+    b. Fluent Wait
+3. Thread.sleep(). -- java
+
+
+
+    How did you locate elements?
+    I have located elements like using
+
+    1. name
+    2. id
+    3. class
+    4. linkedtext -- we use LinedText when the tag starts with <a>  -- anchor tag
+    5. partial linkedtext --we use partial LinedText when the tag starts with <a>  -- anchor tag
+    6. xpath
+    7. CSS selector
+
+When to use xpath?
+
+        When the element doesn't have attribute like name or id, we will use xpath.
+        But company sometimes force us to use xpath doesn't matter what locator
+        we have there.
+
+
+    How many types of xpath?
+
+    1. Absolute--
+    starts from root node(from the very beginning) that means starts with /-- single slash
+
+    2. Relative -- starts from anywhere in the DOM and starts with // --double slash
+
+    Which types of xpath have you used?
+
+    I have used relative xpath.
+
+
+How to use Relative xpath?
+
+    //tagname[@locator = 'value']
+
+The below code is for userName element
+
+<input
+
+autocomplete="off"
+class="um-form-field valid "
+type="text"
+name="username-44"
+id="username-44"
+value=""
+placeholder=""
+data-validate="unique_username_or_email"
+data-key="username"
+aria-invalid="false"
+
+>
+
+
+When there is no name and id how to use xpath?
+
+    1. text() === //tagname[text() = 'value']
+    2. contains(text()) == //tagname[contains(text(), 'value')]
+    3. parent-Child ---- //div[@id ='sticklynavbar']/div/div/nav/div[3]/div/span
+    4. follwing siblings
+    5. Preceeding siblings
+
+
+
+Do you have any automation experience?
+
+    yes I do. I have 4 years of automation experience for UI and API
+    I have used Selenium with Java for UI Automation.
+    I have used Cucumber framework where
+    I used gherkin language for writing my test scenarios.
+    and in the step def for implementing
+    the test cases. I have used TestNG Assertion class for validation.
+     I have also used REstassured for API Automation.
+
+Can you please explain your automation experience?
+
+   Well, I have 4 years of automation experience for UI and API
+    I have used Selenium with Java for UI Automation.
+    I have used Cucumber framework where
+    I used gherkin language for writing my test scenarios.
+    and in the step def for implementing
+    the test cases. I have used TestNG Assertion class for validation.
+     I have also used REstassured for API Automation.
+
+
+    Have you used any code storage tool or version control tool?
+
+   yes. I have used git as version control tool. where I have made master and feature brances.
+   and we push and store code in github.
+
+   Git ----- Making version
+   Github -- storage.
+
+
+   Difference between driver.findElement vs driver.findElements
+
+   Driver.findElement we use when there is a unique element,
+   Driver.findElements we use when we find multiple elements in one xpath, that time we keep
+   all the elements into list of WebElements.
+   To identify a particular element, we use index from the list.
+
+
+    How/where have you used OOP concept in your framework?
+
+
+
+    Explain your Automation Framework?
+
+I have worked in a hybrid framework which is a combination of BDD cucumber and POM.
+It was a maven project and we have a pom.xml file to keep all the dependencies, configurations, Plugins for the project.
+As automation tool we used selenium with Java. I have used selenium version-4.
+It's an open source tool.
+
+In the pom.xml files we keep many third party dependencies like
+ Selenium,
+ webdriverManager,
+ TestNG,
+ Junit,
+ Cucucmber,
+ cucumber adaptor,
+ apache POI,
+ mysql for database connection,
+ extentreport for reporting and many more.
+
+Our framework has different different layers
+
+Configuration layer:
+WE do have a Base class where we initiate browsers and urls.
+Also Common Utility class to keep some common functions/methods like screenshot,
+webDriverWait, JavaScriptExecutor.
+We also keep some sensitive data in the env.properties file.
+
+
+How to run failed Test Case?
+TestNG---
